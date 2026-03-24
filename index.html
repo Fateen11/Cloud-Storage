@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Drive</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div style="font-size: 22px; color: #5f6368;"> <-> Cloud Drive</div>
+        <input type="text" class="search-bar" placeholder="🔍︎    Search in Drive">
+        <div class="profile">F</div>
+        </div>
+        <div class="profile-menu" id="profileMenu">
+    <h4>Settings</h4>
+
+    <label class="toggle">
+        <input type="checkbox" id="darkToggle">
+        🌙 Dark Mode
+    </label>
+</div>
+    </header>
+
+    <div class="container">
+        <nav>
+            <button class="btn-new">+ New</button>
+            <div class="nav-item active">🖥️ My Drive</div>
+            <div class="nav-item">👥 Shared with me</div>
+            <div class="nav-item">⏱️ Recent</div>
+            <div class="nav-item">⭐ Starred</div>
+            <div class="nav-item">🗑️ Trash</div>
+            <br>
+            <div class="container-1">
+                <div class="skill-bar" style="width: 15%">2%</div>
+            </div>
+            <div id="space">
+                <h2>20 GB of 1 TB Used</h2>
+            </div>
+            <p id="text">Free up space?</p>
+        </nav>
+
+        <main>
+<div class="sort-bar">
+    <select id="filterSelect">
+        <option value="all">Filter By</option>
+        <option value="pictures">Pictures</option>
+        <option value="videos">Videos</option>
+        <option value="documents">Documents</option>
+        <option value="music">Music</option>
+        <option value="favorites">Favorites</option>
+    </select>
+</div>
+<br>
+            <h3>My Drive</h3>
+            <div class="file-grid">
+                <div class="file-card"><span class="file-icon">📄</span>Project.pdf</div>
+                <div class="file-card"><span class="file-icon">📊</span>Spreadsheet.xlsx</div>
+                <div class="file-card"><span class="file-icon">🖼️</span>Photo.jpg</div>
+                <div class="file-card"><span class="file-icon">🎬</span>Video.mp4</div>
+                <div class="file-card"><span class="file-icon">📄</span>Document.docx</div>
+                <div class="file-card"><span class="file-icon">📄</span>Project.pdf</div>
+                <div class="file-card"><span class="file-icon">📊</span>Spreadsheet.xlsx</div>
+                <div class="file-card"><span class="file-icon">🖼️</span>Photo.jpg</div>
+                <div class="file-card"><span class="file-icon">🎬</span>Video.mp4</div>
+                <div class="file-card"><span class="file-icon">📄</span>Document.docx</div>
+                <div class="file-card"><span class="file-icon">📄</span>Project.pdf</div>
+                <div class="file-card"><span class="file-icon">📊</span>Spreadsheet.xlsx</div>
+                <div class="file-card"><span class="file-icon">🖼️</span>Photo.jpg</div>
+                <div class="file-card"><span class="file-icon">🎬</span>Video.mp4</div>
+                <div class="file-card"><span class="file-icon">📄</span>Document.docx</div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
